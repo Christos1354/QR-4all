@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
+<script>/* 27-12-2026: ανοίγει στα ελληνικά. Κύπρος, Ελλάδα ή συσκευή στα ελληνικά: σε κάθε νέο άνοιγμα. Αλλού: κρατά τη γλώσσα που διάλεξε ο ίδιος ο επισκέπτης */(function(){try{var z='';try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var home=/Nicosia|Famagusta|Athens/.test(z)||/^el/i.test((navigator.languages&&navigator.languages[0])||navigator.language||''),K={'qr_lang':'"el"'};for(var k in K){if(sessionStorage.getItem('anoigma-'+k))continue;sessionStorage.setItem('anoigma-'+k,'1');if(home||localStorage.getItem(k)===null)localStorage.setItem(k,K[k])}}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#5b3cc4">
 <title>QR Codes · Κωδικοί QR</title>
@@ -456,7 +457,7 @@ title:"QR Codes",subtitle:"Read QR codes and create your own",
  saved:"✔ Image saved",shareFallback:"Image saved. Attach it to your email or message.",
  mailSubject:"QR code",myCaption:"My page"}
 };
-var lang=store("qr_lang")||((navigator.language||"el").toLowerCase().indexOf("el")===0?"el":"en");
+var lang=store("qr_lang")||"el";
 function T(k){return (L[lang]&&L[lang][k])||L.el[k]||k}
 function applyLang(){
   document.documentElement.lang=lang;
